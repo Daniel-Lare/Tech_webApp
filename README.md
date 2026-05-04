@@ -86,8 +86,6 @@ To be the catalyst for technological advancement, helping businesses and individ
 ## 🛠️ Technologies Used
 
 - **HTML5**: Semantic markup and structure
-- **CSS3**: Modern styling with animations and responsive design
-- **JavaScript**: Interactive elements and smooth scrolling
 - **Font Awesome**: Icons and visual elements
 - **Google Fonts**: Typography (Roboto font family)
 
@@ -113,37 +111,8 @@ Update the content in the HTML sections to match your specific needs:
 - Testimonials with real client feedback
 - Contact information and form details
 
-## 📞 Contact Information
 
-- **Address**: 123 Tech Street, Innovation City, IC 12345
-- **Phone**: +1 (555) 123-4567
-- **Email**: info@techcrush.com
-- **Business Hours**: Monday - Friday, 9:00 AM - 6:00 PM
 
-## 🤝 Contributing
-
-We welcome contributions to improve the TechCrush landing page. Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Font Awesome for the icon library
-- Google Fonts for typography
-- Unsplash for placeholder images
-- The open-source community for inspiration and tools
-
-## 🔄 Updates
-
-Stay tuned for updates and new features. Follow us on social media for the latest news and announcements.
 
 ---
 
